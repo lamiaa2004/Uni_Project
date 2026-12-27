@@ -1,0 +1,59 @@
+{
+  "buses": {
+    "bus_01": {
+      "id": "bus_01",
+      "name": "Buriganga (go 1)",
+      "routeDescription": "Asadgat ➔ Shyamoli ➔ Mirpur 1 ➔ Rainkhola ➔ BUBT",
+      "isLive": true,
+      "latitude": 23.7624,
+      "longitude": 90.3522,
+      "speed": 35,
+      "nextStop": "Mirpur 1",
+      "schedule": ["Towards Campus: 07:15 AM", "Return: 05:00 PM"]
+    },
+    "bus_02": {
+      "id": "bus_02",
+      "name": "Padma",
+      "routeDescription": "Shyamoli ➔ Agargaon ➔ Kazipara ➔ Mirpur 10 ➔ Proshika ➔ BUBT",
+      "isLive": false,
+      "latitude": 23.7712,
+      "longitude": 90.3621,
+      "speed": 0,
+      "nextStop": "Shyamoli",
+      "schedule": ["Towards Campus: 07:15 AM", "Return: 04:30 PM"]
+    },
+    "bus_03": {
+      "id": "bus_03",
+      "name": "Jamuna",
+      "routeDescription": "ECB Chattar ➔ Kalshi Bridge ➔ Mirpur 12 ➔ Duyaripara ➔ BUBT",
+      "isLive": false,
+      "latitude": 23.8153,
+      "longitude": 90.3952,
+      "speed": 0,
+      "nextStop": "ECB Chattar",
+      "schedule": ["Towards Campus: 07:40 AM", "Return: 04:30 PM"]
+    },
+    "bus_04": {
+      "id": "bus_04",
+      "name": "Meghna",
+      "routeDescription": "Mirpur 14 ➔ Mirpur 10 ➔ Mirpur 11 ➔ Proshika ➔ BUBT",
+      "isLive": false,
+      "latitude": 23.7951,
+      "longitude": 90.3782,
+      "speed": 0,
+      "nextStop": "Mirpur 14",
+      "schedule": ["Towards Campus: 07:20 AM", "Return: 04:30 PM"]
+    },
+    "bus_05": {
+      "id": "bus_05",
+      "name": "Brahmaputra",
+      "routeDescription": "Nabinagar ➔ Savar ➔ Aminbazar ➔ Gabtoli ➔ Mirpur 1 ➔ BUBT",
+      "isLive": false,
+      "latitude": 23.8644,
+      "longitude": 90.2561,
+      "speed": 0,
+      "nextStop": "Nabinagar",
+      "schedule": ["Towards Campus: 06:45 AM", "Return: 05:00 PM"]
+    }
+  }
+}
